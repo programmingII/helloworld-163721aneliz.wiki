@@ -22,5 +22,11 @@ La programación orientada a objetos consiste en ordenar datos en conjuntos modu
 
 (https://es.ccm.net/contents/412-el-concepto-de-objeto)
 
+#### Virtualizar un PC
+La virtualización de una PC o un servidor es la simulación de alguno de estos dentro de una computadora física, es decir, tomando recursos del hardware de una PC se puede crear una serie de máquinas virtuales (con todos sus respectivos recursos), tantas como el equipo inicialmente mencionado pueda recrear.
+
+(https://sites.google.com/site/incoelectronicasas/mini-tutos/-como-virtualizar-una-pc-o-un-servidor)
+
+
 
 
