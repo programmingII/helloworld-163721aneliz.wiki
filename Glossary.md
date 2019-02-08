@@ -27,6 +27,10 @@ La virtualización de una PC o un servidor es la simulación de alguno de estos 
 
 (https://sites.google.com/site/incoelectronicasas/mini-tutos/-como-virtualizar-una-pc-o-un-servidor)
 
+#### Machine Learning
+Es una disciplina científica del ámbito de la Inteligencia Artificial que crea sistemas que aprenden automáticamente. Aprender en este contexto quiere decir identificar patrones complejos en millones de datos. La máquina que realmente aprende es un algoritmo que revisa los datos y es capaz de predecir comportamientos futuros. Automáticamente, también en este contexto, implica que estos sistemas se mejoran de forma autónoma con el tiempo, sin intervención humana. 
+
+(https://cleverdata.io/que-es-machine-learning-big-data/)
 
 
 
